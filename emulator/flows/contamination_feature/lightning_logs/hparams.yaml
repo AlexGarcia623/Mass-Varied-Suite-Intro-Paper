@@ -1,0 +1,12 @@
+context_dim: 7
+dropout: 0.2738017647073005
+hidden_dims:
+- 32
+- 32
+in_dim: 6
+lr: 4.345179596456935e-05
+num_transforms: 8
+projection_dims:
+- 96
+- 96
+wd: 0.056149345337979245
